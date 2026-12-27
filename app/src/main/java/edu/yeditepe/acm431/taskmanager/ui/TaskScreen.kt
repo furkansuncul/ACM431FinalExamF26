@@ -103,7 +103,7 @@ fun TaskScreenContent(
                 uiState.isLoading -> {
                     // TODO Q5-1: Display a CircularProgressIndicator.
                     CircularProgressIndicator(
-                        modifier = Modifier.align(Alignment.CenterHorizontally)
+
                     )
                 }
 
@@ -111,7 +111,7 @@ fun TaskScreenContent(
                     // TODO Q5-2: Display a helpful message that there are no tasks.
                     Text(
                         text = "No tasks available.",
-                        modifier = Modifier.align(Alignment.CenterHorizontally)
+
                     )
                 }
 

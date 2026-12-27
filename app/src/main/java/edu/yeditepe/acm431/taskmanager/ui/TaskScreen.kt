@@ -110,8 +110,7 @@ fun TaskScreenContent(
                 uiState.tasks.isEmpty() -> {
                     // TODO Q5-2: Display a helpful message that there are no tasks.
                     Text(
-                        text = "No tasks available.",
-
+                        text = "No tasks available."
                     )
                 }
 
